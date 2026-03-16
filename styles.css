@@ -1,0 +1,158 @@
+/*  БАЗОВІ СТИЛІ  */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e1e; 
+    color: #cccccc; 
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    opacity: 0.85; 
+    transition: opacity 0.3s;
+}
+
+img:hover {
+    opacity: 1;
+}
+
+/*  ШАПКА ТА НАВІГАЦІЯ  */
+/* --- ШАПКА ТА НАВІГАЦІЯ --- */
+header {
+    background-color: #252526; 
+    color: #ffffff;
+    padding: 20px 0; /* Зробив відступи рівномірними зверху і знизу */
+    text-align: center;
+    border-bottom: 1px solid #333333;
+}
+
+header h1 {
+    margin-top: 0;
+    margin-bottom: 20px; /* Додав відстань між заголовком і меню */
+    padding: 0 20px;
+}
+
+nav ul.main-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav ul.main-menu li a {
+    display: block;
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 5px; 
+    transition: 0.3s;
+}
+
+nav ul.main-menu li a:hover {
+    background-color: #094771; 
+    color: #ffffff;
+}
+
+/*  ОСНОВНИЙ КОНТЕНТ  */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #252526; 
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5); 
+}
+
+section a {
+    color: #4da6ff; 
+    text-decoration: none;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
+
+/*  CSS GRID ДЛЯ КАРТОК УРОКІВ  */
+.lessons-grid {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.lesson-card {
+    background-color: #2d2d30;
+    padding: 15px;
+    border: 1px solid #3f3f46;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/*  ПІДВАЛ  */
+footer {
+    background-color: #252526;
+    color: #888888; 
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #333333;
+}
+
+/*  АДАПТИВНІСТЬ  */
+@media (max-width: 768px) {
+    .lessons-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- КНОПКА ЗМІНИ ТЕМИ --- */
+.theme-btn {
+    background-color: #4da6ff;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.theme-btn:hover {
+    background-color: #094771;
+}
+
+/* --- СВІТЛА ТЕМА --- */
+body.light-theme {
+    background-color: #f5f5f5;
+    color: #222222;
+}
+
+body.light-theme header,
+body.light-theme footer,
+body.light-theme section {
+    background-color: #ffffff;
+    color: #222222;
+    border-color: #dddddd;
+}
+
+body.light-theme nav ul.main-menu li a {
+    color: #222222;
+}
+
+
+body.light-theme .lesson-card {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
